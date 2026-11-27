@@ -1,96 +1,112 @@
-📊 Student Performance Analysis
-📌 Project Overview
+# 📊 Student Performance Analysis
 
-This project analyzes factors influencing student academic performance using demographic and socioeconomic data.
+## 📌 Project Overview
 
-The goal is to identify:
-Why some students underperform
-Which groups are academically at risk
-What actionable interventions schools can implement
+This project explores the relationship between students' academic performance and various demographic and socioeconomic factors using a dataset of 1,000 students.
 
-🎯 Business Problem
-A school administration wants to understand:
-Why are some students performing poorly?
-Which socioeconomic factors impact performance?
-Which student groups require targeted intervention?
+The objective is to understand which factors are associated with differences in academic performance, identify groups that may be academically at risk, and explore how data-driven insights can support educational decision-making.
 
-🗂 Dataset Information
+The project combines **Exploratory Data Analysis (EDA)** with **Machine Learning** to investigate student performance patterns and predict overall academic scores.
 
-The dataset contains information for 1000 students including:
-Gender
-Race/Ethnicity
-Parental level of education
-Lunch type
-Test preparation course
-Math, Reading, Writing scores
+---
 
-A new feature overall_score was created as:
-overall_score = (math + reading + writing) / 3
+## 🎯 Problem Statement
 
-🔍 Key Insights
-Students with free/reduced lunch score ~8–9 points lower on average.
-Completing test preparation improves performance by ~7–8 points.
-Parental education level positively correlates with student performance.
-Socioeconomic factors influence performance more than subject difficulty.
+Educational institutions often face challenges in identifying students who may struggle academically and understanding the factors contributing to their performance.
 
+This project investigates the following questions:
 
-🤖 Predictive Modeling
+- Which socioeconomic factors are associated with academic performance?
+- Does completing a test preparation course relate to higher scores?
+- How does parental education relate to students' academic outcomes?
+- Which student groups may require additional academic support?
+- Can demographic and socioeconomic features predict a student's overall performance?
 
-Target Variable: overall_score
+---
 
-Features Used:
-Lunch type
-Test preparation
-Parental education
-Gender
-Race/Ethnicity
+## 🗂️ Dataset
 
-Models Used:
-Linear Regression
-Random Forest Regressor
+The dataset contains information about **1,000 students**, including demographic characteristics, socioeconomic indicators, test preparation status, and academic scores.
 
-Model Performance (Linear Regression):
-   MAE ≈ 10.49 (average prediction error in marks)
-   R² ≈ 0.16 (model explains ~16% of variance)
+### Features
 
+| Feature | Description |
+|---|---|
+| Gender | Student's gender |
+| Race/Ethnicity | Student's ethnic group |
+| Parental Level of Education | Highest education level of parents |
+| Lunch | Standard or free/reduced lunch |
+| Test Preparation Course | Whether the student completed test preparation |
+| Math Score | Mathematics test score |
+| Reading Score | Reading test score |
+| Writing Score | Writing test score |
 
-⚠ Limitations
+### Feature Engineering
 
-No attendance data
-No study hours information
-No psychological/behavioral features
-Model explains limited variance
+A new feature, `overall_score`, was created by calculating the average of the three subject scores.
 
+\[
+\text{Overall Score} = \frac{\text{Math}+\text{Reading}+\text{Writing}}{3}
+\]
 
-🚀 Future Improvements
+---
 
-Include attendance and study hours
-Add behavioral/psychological factors
-Apply cross-validation
-Perform hyperparameter tuning
+## 🔍 Exploratory Data Analysis
 
+Exploratory Data Analysis (EDA) was performed to understand the distribution of scores and examine relationships between academic performance and student characteristics.
 
-🛠 Technologies Used
+The analysis focused on:
 
-Python
-Pandas
-Matplotlib
-Seaborn
-Scikit-learn
-Jupyter Notebook
+- Academic performance across demographic groups
+- The relationship between lunch type and scores
+- The impact of test preparation
+- Parental education and student performance
+- Differences in performance across subjects
 
-📁 Project Structure
-student-performance-analysis/
-│
-├── data/
-│   └── StudentsPerformance.csv
-│
-├── student_analysis.ipynb
-├── README.md
-└── requirements.txt
+---
 
+## 📈 Key Findings
 
-👤 Author
-Muzamil
-BSc Computer Science Student
-Aspiring Data Analyst / Data Scientist
+- **Lunch type:** Students receiving free/reduced lunch had lower average scores, with a difference of approximately 8–9 points compared with students receiving standard lunch.
+- **Test preparation:** Students who completed the test preparation course achieved approximately 7–8 points higher on average.
+- **Parental education:** Higher parental education levels were generally associated with better academic performance.
+- **Socioeconomic factors:** Socioeconomic characteristics showed meaningful associations with academic outcomes, although they do not fully explain individual student performance.
+
+These findings represent associations observed in the dataset and should not be interpreted as proof of causation.
+
+---
+
+## 🤖 Machine Learning
+
+The project uses supervised learning to predict students' overall academic scores.
+
+### Target Variable
+
+`overall_score`
+
+### Features
+
+- Lunch type
+- Test preparation course
+- Parental level of education
+- Gender
+- Race/Ethnicity
+
+### Models Implemented
+
+- Linear Regression
+- Random Forest Regressor
+
+### Model Evaluation
+
+The Linear Regression model achieved the following performance:
+
+| Metric | Score |
+|---|---:|
+| Mean Absolute Error (MAE) | 10.49 |
+| R² Score | 0.16 |
+
+**Interpretation:**
+
+- The model's predictions differ from actual scores by approximately 10.49 marks on average.
+- The
