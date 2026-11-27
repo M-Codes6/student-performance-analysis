@@ -109,4 +109,72 @@ The Linear Regression model achieved the following performance:
 **Interpretation:**
 
 - The model's predictions differ from actual scores by approximately 10.49 marks on average.
-- The
+- The model explains approximately 16% of the variation in overall student scores.
+
+The relatively low R² indicates that the selected demographic and socioeconomic features alone are insufficient to accurately predict academic performance.
+
+⚠️ Limitations
+
+The dataset does not include several potentially important factors that could influence academic outcomes, such as:
+
+Student attendance
+
+Daily study hours
+
+Learning habits
+
+Access to educational resources
+
+Motivation and engagement
+
+Teacher or classroom-related factors
+
+Additionally, the model uses a limited set of features and may not capture the complexity of student performance.
+
+🚀 Future Work
+
+Potential improvements and extensions include:
+
+Incorporating attendance and study-hours data
+
+Exploring behavioral and learning-related variables
+
+Applying cross-validation for more reliable model evaluation
+
+Performing hyperparameter tuning
+
+Comparing additional regression models
+
+Improving feature engineering
+
+Investigating fairness and potential bias in predictive models
+
+🛠️ Tech Stack
+
+Python — Programming language
+
+Pandas — Data manipulation and analysis
+
+Matplotlib — Data visualization
+
+Seaborn — Statistical visualization
+
+Scikit-learn — Machine learning
+
+Jupyter Notebook — Interactive analysis
+
+📁 Project Structure
+
+student-performance-analysis/
+│
+├── data/
+│   └── StudentsPerformance.csv
+│
+├── student_analysis.ipynb
+├── README.md
+└── requirements.txt
+
+👤 Author
+
+Muzamil Naik
+MSc Data Science Student
